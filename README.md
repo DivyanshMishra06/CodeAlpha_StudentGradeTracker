@@ -21,4 +21,5 @@ This project allows students/teachers to *add grades, calculate averages, and tr
 
 ---
 
-## 📂 Project Structure
+## Author
+Developed by **Divyansh Mishra** as part of **CodeAlpha Internship – Java Programming**.
